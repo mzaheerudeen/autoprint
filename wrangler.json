@@ -1,14 +1,15 @@
 {
-	"name": "autoprint",
-	"compatibility_date": "2025-10-08",
-	"compatibility_flags": ["nodejs_compat"],
-	"main": "./dist/_worker.js/index.js",
-	"assets": {
-		"directory": "./dist",
-		"binding": "ASSETS"
-	},
-	"observability": {
-		"enabled": true
-	},
-	"upload_source_maps": true
+    "name": "autoprint",
+    "compatibility_date": "2025-10-08",
+    "main": "./worker.js",
+    "workers_dev": true,
+    "kv_namespaces": [
+        {
+            "binding": "AUTOPRINT_KV",
+            "id": "AUTOPRINT_CONFIG"
+        }
+    ],
+    "observability": {
+        "enabled": true
+    }
 }
