@@ -1,4 +1,4 @@
-
+// AutoPrint Manager - Corrected KV Deployment V2
 // AutoPrint Manager CF-3 Production Deployment
 export default {
     async fetch(request, env) {
