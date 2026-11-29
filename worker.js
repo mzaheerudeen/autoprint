@@ -1,4 +1,4 @@
-
+// AutoPrint Manager CF-3 Production Deployment
 export default {
     async fetch(request, env) {
         const url = new URL(request.url);
